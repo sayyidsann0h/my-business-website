@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <title>Contact - BlackHeartz</title>
+  </head>
+  <body>
+    <header>
+      <h1>BlackHeartz</h1>
+      <nav>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About</a> |
+        <a href="contact.html">Contact</a> |
+        <a href="discussion.html">Discussion</a> |
+        <a href="events.html">Events</a>
+      </nav>
+    </header>
+ 
+    <main>
+      <h2 style="color: purple">Contact Us</h2>
+      <p>Email: <a href="mailto:sayyidsannoh@gmail.com">sayyidsannoh@gmail.com</a></p>
+      <p>Phone: <a href="tel:+12148534309">+1(214) 853-4309</a></p>
+      <p>Find us here: <a href="https://www.instagram.com/">Instagram</a></p>
+    
+      <h2 style="color: purple">Join BlackHeartz</h2>
+      <p>Make a free profile and start meeting people, Remember to be respectful and follow the code of conduct. You can upgrade anytime.</p>
+ 
+      <form action="#" method="post" class="signup-form">
+ 
+        <h3 style="color: purple">Your account</h3>
+ 
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" placeholder="Enter a username" required>
+ 
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="example@email.com" required>
+ 
+        <label for="phone">Phone</label>
+        <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10 digits only" required>
+ 
+        <label for="password">Password (8+ characters)</label>
+        <input type="password" id="password" name="password" minlength="8" placeholder="At least 8 characters" required>
+ 
+        <label for="birthday">Birthday (must be 18+)</label>
+        <input type="date" id="birthday" name="birthday" required>
+ 
+        <h3 style="color: purple">Pick a plan</h3>
+ 
+        <p>
+          <input type="radio" id="veil" name="plan" value="black-veil" checked>
+          <label for="veil">Black Veil - Free</label>
+        </p>
+        <p>
+          <input type="radio" id="romance" name="plan" value="dark-romance">
+          <label for="romance">Dark Romance - $14.99/month</label>
+        </p>
+        <p>
+          <input type="radio" id="forever" name="plan" value="forever-heartz">
+          <label for="forever">Forever Heartz - $24.99/month</label>
+        </p>
+ 
+        <h3 style="color: purple">About you</h3>
+ 
+        <label for="genre">Favorite type of emo</label>
+        <select id="genre" name="genre">
+          <option value="">Choose one...</option>
+          <option value="midwest">Midwest emo</option>
+          <option value="poppunk">Pop punk</option>
+          <option value="screamo">Screamo</option>
+          <option value="emorap">Emo rap</option>
+          <option value="classic">Classic 2000s emo</option>
+        </select>
+ 
+        <p>What are you into?</p>
+        <p>
+          <input type="checkbox" id="concerts" name="interests" value="concerts">
+          <label for="concerts">Concerts</label>
+        </p>
+        <p>
+          <input type="checkbox" id="playlists" name="interests" value="playlists">
+          <label for="playlists">Playlists</label>
+        </p>
+        <p>
+          <input type="checkbox" id="fashion" name="interests" value="fashion">
+          <label for="fashion">Alt fashion</label>
+        </p>
+        <p>
+          <input type="checkbox" id="meetups" name="interests" value="meetups">
+          <label for="meetups">Meetups</label>
+        </p>
+ 
+        <p>
+          <input type="checkbox" id="agree" name="agree" required>
+          <label for="agree">I'm 18 or older and I agree to the community rules</label>
+        </p>
+ 
+        <button type="submit">Join Now</button>
+      </form>
+    </main>
+ 
+    <footer>
+      <p>&copy; 2026 BlackHeartz</p>
+    </footer>
+ 
+    <script>
+      const form = document.querySelector("form");
+ 
+      form.addEventListener("submit", function(event) {
+        const email = document.getElementById("email").value.trim();
+        const phone = document.getElementById("phone").value.trim();
+        const birthday = document.getElementById("birthday").value;
+ 
+        if (!email.includes("@") || !email.includes(".")) {
+          alert("Please enter a valid email address (it needs an '@' and a domain like .com).");
+          event.preventDefault();
+          return;
+        }
+ 
+        if (phone.length !== 10 || isNaN(phone)) {
+          alert("Phone number must be exactly 10 digits, using numbers only.");
+          event.preventDefault();
+          return;
+        }
+ 
+        const birthDate = new Date(birthday);
+        const today = new Date();
+        let age = today.getFullYear() - birthDate.getUTCFullYear();
+ 
+        const birthdayThisYear = new Date(today.getFullYear(), birthDate.getUTCMonth(), birthDate.getUTCDate());
+        if (today < birthdayThisYear) {
+          age--;
+        }
+ 
+        if (age < 18) {
+          alert("Sorry, you must be 18 or older to join BlackHeartz.");
+          event.preventDefault();
+          return;
+        }
+ 
+        alert("Welcome to BlackHeartz! Your profile has been submitted.");
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,678 @@
+body {
+  background-color: rgb(231, 84, 128);
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  padding: 20px;
+}
+
+h1 {
+  color: pink;
+  text-align: center;
+}
+
+h2, h3 {
+  color: white;
+  font-style: italic;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: black;
+}
+
+
+nav a {
+  text-decoration: none;
+  color: white;
+  background-color: purple;
+  padding: 5px 10px;
+  margin: 0 5px;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  background-color: darkred;
+}
+
+header h1 {
+  color: white;
+}
+
+header, footer {
+  background-color: red;
+  padding: 10px;
+  text-align: center;
+}
+
+main {
+  margin: 20px auto;
+  width: 80%;
+}
+
+
+img {
+  max-width: 100%;
+}
+ 
+
+.banner {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  margin-top: 20px;
+}
+ 
+.center-img {
+  display: block;
+  margin: 20px auto;
+  border-radius: 8px;
+}
+ 
+
+.video-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  aspect-ratio: 16 / 9;
+  margin: 10px 0 20px;
+}
+ 
+.video-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 20px 0;
+}
+ 
+.pricing-table {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  border: 2px solid purple;
+  background-color: white;
+}
+ 
+.pricing-table caption {
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 10px;
+}
+ 
+.pricing-table th {
+  border: 1px solid purple;
+  padding: 12px 14px;
+  text-align: left;
+  color: black;
+}
+
+.pricing-table td {
+  border: 1px solid purple;
+  padding: 12px 14px;
+  text-align: left;
+  color: black;
+}
+ 
+.pricing-table thead th {
+  background-color: purple;
+  color: white;
+  text-align: center;
+  font-size: 1.05rem;
+}
+ 
+.pricing-table tbody th[scope="row"] {
+  font-weight: bold;
+  white-space: nowrap;
+}
+ 
+.pricing-table tbody tr:nth-child(odd) {
+  background-color: #fff0f5;
+}
+ 
+.pricing-table tbody tr:nth-child(even) {
+  background-color: #f8cfe0;
+}
+ 
+.pricing-table tbody tr:hover {
+  background-color: #e9a9c4;
+}
+
+.signup-form {
+  max-width: 500px;
+  margin: 20px 0;
+  padding: 10px 20px 20px;
+  background-color: #fff0f5;
+  border: 2px solid purple;
+  border-radius: 8px;
+}
+ 
+.signup-form label {
+  color: black;
+}
+
+.signup-form input[type="text"],
+.signup-form input[type="email"],
+.signup-form input[type="tel"],
+.signup-form input[type="password"],
+.signup-form input[type="date"],
+.signup-form select {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 4px 0 16px;
+  padding: 10px;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  color: black;
+  background-color: white;
+  border: 1px solid purple;
+  border-radius: 4px;
+}
+ 
+.signup-form input:focus,
+.signup-form select:focus {
+  outline: none;
+  border-color: darkred;
+  box-shadow: 0 0 0 2px rgba(139, 0, 0, 0.3);
+}
+ 
+
+.signup-form input[type="radio"],
+.signup-form input[type="checkbox"] {
+  margin-right: 8px;
+  accent-color: purple;
+}
+ 
+.signup-form button {
+  padding: 10px 24px;
+  font-size: 16px;
+  color: white;
+  background-color: purple;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+ 
+.signup-form button:hover {
+  background-color: darkred;
+}
+ 
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+.sidebar {
+  width: 25%;
+  border: 2px solid purple;
+  padding: 10px;
+}
+
+.main-content {
+  width: 75%;
+}
+
+.discussion-wrapper {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 20px;
+  border: 2px solid purple;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.discussion-wrapper h2,
+.discussion-wrapper h3 {
+  color: purple;
+  text-align: left;
+}
+
+.discussion-wrapper iframe {
+  display: block;
+  width: 100%;
+  height: 600px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #fff0f5;
+}
+
+.discussion-wrapper .fallback {
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.discussion-wrapper .group-button {
+  display: inline-block;
+  margin: 8px 0 0;
+  padding: 10px 20px;
+  color: white;
+  background-color: purple;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.discussion-wrapper .group-button:hover {
+  background-color: darkred;
+}
+
+.discussion-rules {
+  background-color: #fff0f5;
+  border-left: 4px solid purple;
+  padding: 10px 20px;
+  margin: 15px 0;
+}
+
+.discussion-rules li {
+  color: black;
+}
+
+
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar,
+  .main-content {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+body {
+  background-color: rgb(231, 84, 128);
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  padding: 20px;
+}
+
+h1 {
+  color: pink;
+  text-align: center;
+}
+
+h2, h3 {
+  color: white;
+  font-style: italic;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: black;
+}
+
+
+nav a {
+  text-decoration: none;
+  color: white;
+  background-color: purple;
+  padding: 5px 10px;
+  margin: 0 5px;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  background-color: darkred;
+}
+
+header h1 {
+  color: white;
+}
+
+header, footer {
+  background-color: red;
+  padding: 10px;
+  text-align: center;
+}
+
+main {
+  margin: 20px auto;
+  width: 80%;
+}
+
+
+img {
+  max-width: 100%;
+}
+ 
+
+.banner {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  margin-top: 20px;
+}
+ 
+.center-img {
+  display: block;
+  margin: 20px auto;
+  border-radius: 8px;
+}
+ 
+
+.video-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  aspect-ratio: 16 / 9;
+  margin: 10px 0 20px;
+}
+ 
+.video-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin: 20px 0;
+}
+ 
+.pricing-table {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  border: 2px solid purple;
+  background-color: white;
+}
+ 
+.pricing-table caption {
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 10px;
+}
+ 
+.pricing-table th {
+  border: 1px solid purple;
+  padding: 12px 14px;
+  text-align: left;
+  color: black;
+}
+
+.pricing-table td {
+  border: 1px solid purple;
+  padding: 12px 14px;
+  text-align: left;
+  color: black;
+}
+ 
+.pricing-table thead th {
+  background-color: purple;
+  color: white;
+  text-align: center;
+  font-size: 1.05rem;
+}
+ 
+.pricing-table tbody th[scope="row"] {
+  font-weight: bold;
+  white-space: nowrap;
+}
+ 
+.pricing-table tbody tr:nth-child(odd) {
+  background-color: #fff0f5;
+}
+ 
+.pricing-table tbody tr:nth-child(even) {
+  background-color: #f8cfe0;
+}
+ 
+.pricing-table tbody tr:hover {
+  background-color: #e9a9c4;
+}
+
+.signup-form {
+  max-width: 500px;
+  margin: 20px 0;
+  padding: 10px 20px 20px;
+  background-color: #fff0f5;
+  border: 2px solid purple;
+  border-radius: 8px;
+}
+ 
+.signup-form label {
+  color: black;
+}
+
+.signup-form input[type="text"],
+.signup-form input[type="email"],
+.signup-form input[type="tel"],
+.signup-form input[type="password"],
+.signup-form input[type="date"],
+.signup-form select {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 4px 0 16px;
+  padding: 10px;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+  color: black;
+  background-color: white;
+  border: 1px solid purple;
+  border-radius: 4px;
+}
+ 
+.signup-form input:focus,
+.signup-form select:focus {
+  outline: none;
+  border-color: darkred;
+  box-shadow: 0 0 0 2px rgba(139, 0, 0, 0.3);
+}
+ 
+
+.signup-form input[type="radio"],
+.signup-form input[type="checkbox"] {
+  margin-right: 8px;
+  accent-color: purple;
+}
+ 
+.signup-form button {
+  padding: 10px 24px;
+  font-size: 16px;
+  color: white;
+  background-color: purple;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+ 
+.signup-form button:hover {
+  background-color: darkred;
+}
+ 
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+.sidebar {
+  width: 25%;
+  border: 2px solid purple;
+  padding: 10px;
+}
+
+.main-content {
+  width: 75%;
+}
+
+.discussion-wrapper {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 20px;
+  border: 2px solid purple;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.discussion-wrapper h2,
+.discussion-wrapper h3 {
+  color: purple;
+  text-align: left;
+}
+
+.discussion-wrapper iframe {
+  display: block;
+  width: 100%;
+  height: 600px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #fff0f5;
+}
+
+.discussion-wrapper{
+  background-color: darkred;
+}
+
+.fallback {
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.discussion-wrapper {
+  display: inline-block;
+  margin: 8px 0 0;
+  padding: 10px 20px;
+  color: white;
+  background-color: purple;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.group-button {
+  display: inline-block;
+  margin: 8px 0 0;
+  padding: 10px 20px;
+  color: white;
+  background-color: purple;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.discussion-wrapper {
+  background-color: darkred;
+}
+
+.group-button:hover {
+  background-color: darkred;
+}
+
+.discussion-rules {
+  background-color: #fff0f5;
+  border-left: 4px solid purple;
+  padding: 10px 20px;
+  margin: 15px 0;
+}
+
+.discussion-rules li {
+  color: black;
+}
+
+
+@media (max-width: 600px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar,
+  .main-content {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
+
+.data-wrapper {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 20px;
+  border: 2px solid purple;
+  border-radius: 10px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.data-wrapper h2 {
+  color: purple;
+  text-align: left;
+}
+.data-wrapper h3 {
+  color: purple;
+  text-align: left;
+}
+
+.data-wrapper iframe {
+  display: block;
+  width: 100%;
+  height: 550px;
+  border: 0;
+  border-radius: 8px;
+  background-color: #fff0f5;
+}
+
+.data-note {
+  background-color: #fff0f5;
+  border-left: 4px solid purple;
+  padding: 10px 20px;
+  margin: 15px 0;
+}
+
+.data-wrapper .fallback {
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.data-wrapper .group-button {
+  display: inline-block;
+  margin: 8px 0 0;
+  padding: 10px 20px;
+  color: white;
+  background-color: purple;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+
+
+.group-button:hover {
+  background-color: darkred;
+}
+
+.data-wrapper .view-label {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: bold;
+  color: white;
+  background-color: purple;
+  border-radius: 20px;
+}
+
+.data-wrapper.detail-view iframe {
+  height: 350px;
+}
+
+.data-wrapper.detail-view {
+  border-width: 3px;
+}
